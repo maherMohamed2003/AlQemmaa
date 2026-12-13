@@ -9,7 +9,7 @@
 
 (function () {
   // عنوان جذر السيرفر (من غير /api ومن غير / في الآخر)
-  const API_ROOT = "http://softprime240gma-001-site1.itempurl.com";
+  const API_ROOT = "https://softprime240gma-001-site1.itempurl.com";
 
   window.APP_CONFIG = {
     // جذر السيرفر (يستخدم لبناء روابط الفيديوهات مثلًا)
